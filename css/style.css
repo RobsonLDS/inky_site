@@ -1,0 +1,242 @@
+/* =======================================
+   WHITE MODE — Identidade Visual
+======================================= */
+
+/* Fundo geral claro */
+body {
+  background-color: #fafafa; /* branco suave */
+  color: #333;              /* texto escuro */
+  font-family: 'Roboto', sans-serif;
+}
+
+/* HERO claro com amarelo sutil */
+header.hero {
+  min-height: 60vh;
+  background-color: #fff3a3; /* amarelo suave e elegante */
+}
+
+/* Título principal */
+.hero-title {
+  font-weight: 800;
+  color: #6e00ff; /* roxo moderno */
+}
+
+/* =======================================
+   Badges
+======================================= */
+
+.badge-quality {
+  background: rgba(250, 204, 21, 0.25);   /* amarelo suave */
+  border: 1px solid rgba(250, 204, 21, 0.5);
+  color: #b45309;                        /* dourado escuro */
+}
+
+.badge-warning-custom {
+  background: rgba(110, 0, 255, 0.1);    /* roxo suave */
+  border: 1px solid rgba(110, 0, 255, 0.3);
+  color: #6e00ff;                        /* roxo vivo */
+}
+
+/* =======================================
+   Preços
+======================================= */
+
+.price-highlight {
+  font-size: 2.2rem;
+  font-weight: 700;
+  /*color: #facc15 !important; /* amarelo */
+}
+
+/* =======================================
+   Cards e seções
+======================================= */
+
+.section-card {
+  background: #ffffff;
+  border-radius: 1rem;
+  border: 1px solid rgba(0,0,0,0.08); /* borda bem leve */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Cards de cada item */
+.card {
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.card h3, .card h5 {
+  color: #6e00ff; /* roxo para títulos */
+}
+
+.card .text-muted {
+  color: #555 !important; /* texto cinza elegante */
+}
+
+/* =======================================
+   Ícones
+======================================= */
+
+i.text-primary,
+i.text-info,
+i.text-success,
+i.text-warning {
+  color: #facc15 !important; /* amarelo */
+}
+
+/* =======================================
+   Divisores
+======================================= */
+
+hr {
+  border-color: rgba(0,0,0,0.1);
+}
+
+.vr {
+  border-color: rgba(0,0,0,0.1);
+}
+
+/* =======================================
+   Footer
+======================================= */
+
+footer {
+  border-top: 1px solid rgba(0,0,0,0.1);
+  background-color: #fff;
+}
+
+footer p {
+  color: #555 !important;
+}
+
+.navbar {
+  background-color: #6e00ff !important;   /* amarelo principal */
+  border-bottom: 1px solid rgba(0,0,0,0.15);
+}
+
+/* Marca (nome do Paulo) */
+.navbar .navbar-brand {
+  color: #facc15 !important;               /* roxo escuro — legível */
+  font-weight: 700;
+}
+
+/* Ícone do lado do nome */
+.navbar .navbar-brand i {
+  color: #facc15 !important;               /* roxo escuro */
+}
+
+/* Links futuros da navbar */
+.navbar .nav-link {
+  color: #facc15 !important;               /* roxo escuro */
+  font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+  color: #b45309 !important;               /* roxo mais profundo no hover */
+}
+
+.cor-bege{
+    background-color: #fff3a3;
+    color: #fff3a3;
+}
+
+.bg-bege{
+    background-color: #fff3a3;
+}
+
+/* Botão flutuante para voltar ao topo */
+.btn-topo {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 48px;
+  height: 48px;
+  background-color: #facc15; /* amarelo principal */
+  color: #4b008f;           /* roxo escuro */
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 9999;
+}
+
+.btn-topo:hover {
+  background-color: #ffe666; /* amarelo mais claro no hover */
+}
+    
+/* Quando aparecer */
+.btn-topo.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Animação de slide suave para o menu mobile */
+#navbarContent {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease-in-out;
+}
+
+/* Alinhar os links da navbar à direita */
+#navbarContent .navbar-nav {
+  margin-left: auto !important;
+  text-align: right;
+}
+
+#navbarContent.collapse {
+  display: block;
+}
+
+/* Quando o menu estiver aberto (mobile) */
+#navbarContent.show {
+  max-height: 400px;                    /* ajusta se precisar de mais espaço */
+}
+
+/* Em telas grandes, não limitar altura nem esconder overflow */
+
+@media (min-width: 992px) {
+  #navbarContent {
+    margin-left: auto !important;
+    display: flex;
+    max-height: none;
+    overflow: visible;
+    justify-content: flex-end;
+  }
+}
+
+/* Estado normal dos links */
+.navbar .nav-link {
+  position: relative;
+  font-weight: 500;
+}
+
+/* Link ativo (seção atual) */
+.navbar .nav-link.active {
+  color: #4b008f !important; /* roxo escuro */
+}
+
+/* Barra amarela embaixo do link ativo */
+.navbar .nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 3px;
+  background-color: #facc15; /* amarelo */
+  border-radius: 999px;
+}
+
+.section-anchor {
+  display: block;
+  height: 80px;   /* altura suficiente para scrollspy detectar */
+  margin-top: -80px; 
+  visibility: hidden;
+}

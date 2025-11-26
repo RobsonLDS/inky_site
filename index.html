@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <title>Digitalização de Fitas - Inky1003</title>
+    <!-- MDB icon -->
+    <link rel="icon" href="img/mdb-favicon.ico" type="image/x-icon" />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <!-- Google Fonts Roboto -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap"
+    />
+
+    <!-- MDB -->
+    <link rel="stylesheet" href="css/mdb.min.css" />
+
+    <!-- Estilo Personalizado -->
+    <link rel="stylesheet" href="css/style.css" />
+
+  </head>
+
+  <!-- Botão "Voltar ao Topo" -->
+  <button id="btnTopo" class="btn-topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <body id="digitalizacao">
+    
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+      <div class="container">
+
+        <!-- Marca -->
+        <a class="navbar-brand fw-bold" href="#">
+          <i class="fas fa-film me-2"></i>
+          Paulo Mateus Viana
+        </a>
+
+        <!-- Botão mobile -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-mdb-toggle="collapse"
+          data-mdb-target="#navbarContent"
+          aria-controls="navbarContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Links -->
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <ul class="navbar-nav mb-2 mb-lg-0">
+
+            <li class="nav-item">
+              <a class="nav-link" href="#digitalizacao">Digitalização</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#valores">Valores</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#formatos">Formatos</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#contato">Contato</a>
+            </li>
+
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero d-flex align-items-center">
+      <div class="container py-5">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <span class="badge badge-quality mb-3">
+              <i class="fas fa-star-half-stroke me-2"></i>
+              Captura profissional, nada de formatos legados
+            </span>
+
+            <h1 class="display-4 hero-title mb-3">
+              Digitalização profissional de fitas analógicas
+            </h1>
+
+            <p class="lead mb-4">
+              Serviço pensado para preservar suas memórias com
+              <strong>alta qualidade</strong>, equipamentos adequados e
+              formatos modernos. Nada de MPEG-2 lavado ou placas de captura ruins.
+            </p>
+
+            <div class="d-flex flex-wrap align-items-center gap-3 mb-3">
+              <div>
+                <span class="text-muted small d-block">A partir de</span>
+                <span class="price-highlight text-primary">R$ 30,00</span>
+                <span class="d-block text-muted">por fita até 1 hora</span>
+              </div>
+
+              <div class="vr d-none d-md-block text-secondary mx-3 cor-bege"></div>
+
+              <div>
+                <span class="text-muted small d-block">Fitas mais longas</span>
+                <span class="h4 fw-bold">R$ 60,00</span>
+                <span class="d-block text-muted">de 1 a 2 horas de gravação</span>
+              </div>
+            </div>
+
+            <p class="text-muted mb-1">
+              <small>Valores vigentes desde: <strong>01/12/2025</strong></small>
+            </p>
+            <p class="text-muted">
+              <small>
+                O processo é cuidadoso: uma única fita de 2 horas pode levar
+                até <strong>3 dias de trabalho</strong>, do começo ao fim.
+              </small>
+            </p>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="section-card p-4 shadow-4-strong">
+              <h3 class="h4 mb-3">
+                <i class="fas fa-circle-info me-2 text-primary"></i>
+                Como funciona o serviço
+              </h3>
+              <ul class="text-sm mb-0">
+                <li class="mb-2">Captura feita com equipamentos de qualidade, evitando perda de detalhes.</li>
+                <li class="mb-2">Conversão para formatos modernos, compatíveis com os principais aparelhos.</li>
+                <li class="mb-2">
+                  Você recebe o vídeo pronto para assistir, no formato escolhido, enviado por
+                  <strong>serviço de nuvem</strong> (ex.: Google Drive).
+                </li>
+                <li class="mb-0">
+                  Fretes e mídias físicas são por conta do cliente – você pode
+                  <strong>enviar sua própria mídia</strong> ou comprar online direto para o endereço do serviço.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- <hr id="valores" style="visibility: hidden;">  -->
+    <span id="valores" class="section-anchor"></span>
+
+    <!-- Conteúdo principal -->
+    <main class="container my-5">
+      <!-- Seção de preços -->
+      <section class="mb-5">
+        <div class="section-card p-4 p-md-5 mb-4">
+          <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 mb-3">
+            <h3 class="h4 mb-0">
+              <i class="fas fa-money-bill-wave me-2 text-success"></i>
+              Tabela de valores por fita
+            </h3>
+            <span class="badge badge-warning-custom">
+              Cobrança sempre considera a <strong>hora incompleta</strong> da fita
+            </span>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card h-100 bg-transparent border border-secondary">
+                <div class="card-body">
+                  <h3 class="h5 mb-2">Até 1 hora gravada</h3>
+                  <p class="display-6 fw-bold text-primary mb-2">R$ 30,00</p>
+                  <p class="text-muted mb-0">
+                    Valor mínimo por fita. Ideal para gravações curtas, trechos específicos
+                    ou fitas parcialmente utilizadas.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card h-100 bg-transparent border border-secondary">
+                <div class="card-body">
+                  <h3 class="h5 mb-2">De 1 a 2 horas gravadas</h3>
+                  <p class="display-6 fw-bold text-primary mb-2">R$ 60,00</p>
+                  <p class="text-muted mb-0">
+                    Fitas mais longas, com conteúdo próximo à capacidade total.
+                    O cálculo considera sempre a hora incompleta da fita.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card h-100 bg-transparent border border-secondary">
+                <div class="card-body">
+                  <h3 class="h5 mb-2">Limpeza da fita</h3>
+                  <p class="display-6 fw-bold text-primary mb-2">R$ 20,00</p>
+                  <p class="text-muted mb-0">
+                    Serviço opcional, mas recomendado para fitas antigas ou com
+                    sinais de sujeira, mofo ou desgaste. A limpeza ocupa tempo
+                    e ajuda a preservar o conteúdo e o equipamento.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-muted small">
+          <i class="fas fa-triangle-exclamation me-2 text-warning"></i>
+          Fretes (envio e devolução) e mídias físicas (pendrive, HD, DVD etc.)
+          são de responsabilidade do cliente.
+        </p>
+      </section>
+
+      <!-- <hr id="formatos" style="visibility: hidden;"> -->
+      <span id="formatos" class="section-anchor"></span>
+
+      <!-- Formatos de arquivo -->
+      <section class="mb-5">
+        <div class="section-card p-4 p-md-5">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+            <div>
+              <h3 class="h4 mb-1">
+                <i class="fas fa-file-video me-2 text-info"></i>
+                Formatos de entrega do vídeo
+              </h3>
+              <p class="text-muted mb-0">
+                Todos os formatos (exceto ProRes FLAC) podem ser entregues em arquivos
+                <strong>MP4</strong> ou <strong>MKV</strong>, conforme combinado.
+              </p>
+            </div>
+
+            <span class="badge bg-primary bg-opacity-50">
+              Não sabe qual formato escolher? <strong>A gente explica!</strong>
+            </span>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+              <div class="card h-100 bg-transparent border border-secondary">
+                <div class="card-body">
+                  <h3 class="h5 mb-2">MPEG-4 + AAC</h3>
+                  <p class="text-muted mb-2">
+                    <strong>Uso geral</strong> – compatível com quase todos os aparelhos:
+                    TVs, computadores, celulares, tablets, players de mídia.
+                  </p>
+                  <p class="text-muted small mb-0">
+                    Indicado para quem quer simplesmente assistir ao vídeo
+                    sem se preocupar com detalhes técnicos.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card h-100 bg-transparent border border-secondary">
+                <div class="card-body">
+                  <h3 class="h5 mb-2">AV1 + Opus</h3>
+                  <p class="text-muted mb-2">
+                    <strong>Alta eficiência</strong> – metade do tamanho do MPEG-4, com
+                    qualidade superior.
+                  </p>
+                  <p class="text-muted small mb-0">
+                    Compatível com VLC e alguns players/TVs modernas.
+                    Ótimo para quem quer boa qualidade ocupando menos espaço.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card h-100 bg-transparent border border-secondary">
+                <div class="card-body">
+                  <h3 class="h5 mb-2">ProRes + FLAC</h3>
+                  <p class="text-muted mb-2">
+                    <strong>Profissional</strong> – indicado para edição de áudio e vídeo,
+                    pós-produção e arquivamento com alta fidelidade.
+                  </p>
+                  <p class="text-muted small mb-0">
+                    Ideal para profissionais do audiovisual que vão tratar, editar e
+                    reaproveitar o material em outros projetos.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="card h-100 bg-transparent border border-secondary">
+                <div class="card-body">
+                  <h3 class="h5 mb-2">H.264 Lossless + FLAC</h3>
+                  <p class="text-muted mb-2">
+                    <strong>Profissional com menor tamanho</strong> – alternativa ao
+                    ProRes, mantendo alta qualidade com arquivos menores.
+                  </p>
+                  <p class="text-muted small mb-0">
+                    Bom equilíbrio entre qualidade e espaço, também voltado a
+                    profissionais e entusiastas exigentes.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <hr class="my-4 border-secondary" />
+
+          <div class="d-flex flex-column flex-md-row justify-content-between gap-3 align-items-start">
+            <div class="d-flex align-items-center">
+              <i class="fas fa-question-circle fa-2x text-info me-3"></i>
+              <p class="mb-0 text-muted">
+                Se você não tiver certeza sobre qual formato escolher, o Paulo pode
+                orientar com base em como você pretende assistir, guardar ou editar
+                o material.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <span id="contato" class="section-anchor"></span>
+    <footer class="py-4 bg-bege">
+      <div class="container">
+
+        <div class="row align-items-start">
+        <!-- CONTATO (ESQUERDA) -->
+        <div class="footer-contato col-md-4">
+          <h6 class="fw-bold mb-2 text-dark">Contato</h6>
+
+          <p class="mb-1 text-muted small">
+            <i class="fas fa-phone me-2"></i>
+            (11) 99999-9999
+          </p>
+
+          <p class="mb-1 text-muted small">
+            <i class="fas fa-envelope me-2"></i>
+            paulo.viana@example.com
+          </p>
+
+          <p class="mb-1 text-muted small">
+            <i class="fas fa-map-marker-alt me-2"></i>
+            São Paulo – SP
+          </p>
+        </div>
+
+        <div class="footer-none col-md-4"></div>
+
+        <!-- TEXTOS EXISTENTES (DIREITA) -->
+        <div class="footer-info col-md-4 text-md-end">
+          <p class="mb-0 text-muted small">
+            Fretes, mídias físicas e combinações específicas serão alinhados diretamente com o cliente.
+          </p>
+          <hr>
+          <p class="mb-0 text-muted small">
+            © <span id="ano-atual"></span> – Serviço de digitalização de fitas por
+            <strong>Paulo Mateus Viana</strong>.
+          </p>
+        </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- jQuery (antes do MDB) -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- MDB -->
+    <!-- <script type="text/javascript" src="js/mdb.umd.min.js"></script> -->
+    <script
+      type="text/javascript"
+      src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/7.3.0/mdb.umd.min.js">
+    </script>
+
+    <!-- Script personalizado -->
+    <script type="text/javascript" src="js/index.js"></script>
+
+  </body>
+</html>
