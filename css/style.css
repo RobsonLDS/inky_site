@@ -1,3 +1,13 @@
+/*
+Cores do Paulo
+
+amarelo claro = #fff9d4
+amarelo forte = #ffe155
+marron do cabelo = #541900
+roxo da camiseta = #a659bf
+
+*/
+
 /* =======================================
    WHITE MODE — Identidade Visual
 ======================================= */
@@ -12,13 +22,13 @@ body {
 /* HERO claro com amarelo sutil */
 header.hero {
   min-height: 60vh;
-  background-color: #fff3a3; /* amarelo suave e elegante */
+  background-color: #fff9d4; /* amarelo suave e elegante */
 }
 
 /* Título principal */
 .hero-title {
   font-weight: 800;
-  color: #6e00ff; /* roxo moderno */
+  color: #a659bf; /* roxo moderno */
 }
 
 /* =======================================
@@ -34,7 +44,7 @@ header.hero {
 .badge-warning-custom {
   background: rgba(110, 0, 255, 0.1);    /* roxo suave */
   border: 1px solid rgba(110, 0, 255, 0.3);
-  color: #6e00ff;                        /* roxo vivo */
+  color: #a659bf;                        /* roxo vivo */
 }
 
 /* =======================================
@@ -66,7 +76,7 @@ header.hero {
 }
 
 .card h3, .card h5 {
-  color: #6e00ff; /* roxo para títulos */
+  color: #a659bf; /* roxo para títulos */
 }
 
 .card .text-muted {
@@ -81,7 +91,7 @@ i.text-primary,
 i.text-info,
 i.text-success,
 i.text-warning {
-  color: #facc15 !important; /* amarelo */
+  color: #ffe155 !important; /* amarelo */
 }
 
 /* =======================================
@@ -110,38 +120,38 @@ footer p {
 }
 
 .navbar {
-  background-color: #6e00ff !important;   /* amarelo principal */
+  background-color: #a659bf !important;   /* amarelo principal */
   border-bottom: 1px solid rgba(0,0,0,0.15);
 }
 
 /* Marca (nome do Paulo) */
 .navbar .navbar-brand {
-  color: #facc15 !important;               /* roxo escuro — legível */
+  color: #fff9d4 !important;               /* roxo escuro — legível */
   font-weight: 700;
 }
 
 /* Ícone do lado do nome */
 .navbar .navbar-brand i {
-  color: #facc15 !important;               /* roxo escuro */
+  color: #fff9d4 !important;               /* roxo escuro */
 }
 
 /* Links futuros da navbar */
 .navbar .nav-link {
-  color: #facc15 !important;               /* roxo escuro */
+  color: #fff9d4 !important;               /* roxo escuro */
   font-weight: 500;
 }
 
 .navbar .nav-link:hover {
-  color: #b45309 !important;               /* roxo mais profundo no hover */
+  color: #541900 !important;               /* roxo mais profundo no hover */
 }
 
 .cor-bege{
-    background-color: #fff3a3;
-    color: #fff3a3;
+    background-color: #fff9d4;
+    color: #fff9d4;
 }
 
 .bg-bege{
-    background-color: #fff3a3;
+    background-color: #fff9d4;
 }
 
 /* Botão flutuante para voltar ao topo */
@@ -151,8 +161,8 @@ footer p {
   right: 30px;
   width: 48px;
   height: 48px;
-  background-color: #facc15; /* amarelo principal */
-  color: #4b008f;           /* roxo escuro */
+  background-color: #ffe155; /* amarelo principal */
+  color: #a659bf;           /* roxo escuro */
   border: none;
   border-radius: 50%;
   display: flex;
@@ -168,7 +178,7 @@ footer p {
 }
 
 .btn-topo:hover {
-  background-color: #ffe666; /* amarelo mais claro no hover */
+  background-color: #fff9d4; /* amarelo mais claro no hover */
 }
     
 /* Quando aparecer */
@@ -219,7 +229,7 @@ footer p {
 
 /* Link ativo (seção atual) */
 .navbar .nav-link.active {
-  color: #4b008f !important; /* roxo escuro */
+  color: #541900 !important; /* roxo escuro */
 }
 
 /* Barra amarela embaixo do link ativo */
@@ -230,7 +240,7 @@ footer p {
   bottom: -4px;
   width: 100%;
   height: 3px;
-  background-color: #facc15; /* amarelo */
+  background-color: #fff9d4; /* amarelo */
   border-radius: 999px;
 }
 
@@ -239,4 +249,10 @@ footer p {
   height: 80px;   /* altura suficiente para scrollspy detectar */
   margin-top: -80px; 
   visibility: hidden;
+}
+
+header.hero,
+main section,
+footer {
+  scroll-margin-top: 90px; /* ajusta para a altura da sua navbar */
 }
